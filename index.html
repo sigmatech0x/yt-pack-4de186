@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow,noarchive,nosnippet,noimageindex">
+<meta name="googlebot" content="noindex,nofollow,noimageindex"><meta name="yandex" content="none"><meta name="bingbot" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer"><meta name="color-scheme" content="dark">
+<title>Выпуск с Николасом: загрузка на YouTube и A/B-тесты</title>
+<link rel="icon" href="img/avatar.jpg">
+<style>
+:root{--bg:#0d0d0f;--pn:#17171a;--ln:#2a2a2f;--tx:#f3f3f4;--mu:#a3a3ab;--rd:#ff3b3f;--r:12px}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+main{max-width:1160px;margin:0 auto;padding:40px 24px 96px}
+h1{font-size:clamp(30px,5vw,46px);line-height:1.08;letter-spacing:-.022em;font-weight:800;margin:0 0 14px;max-width:18ch;text-wrap:balance}
+h2{font-size:26px;line-height:1.2;letter-spacing:-.012em;font-weight:750;margin:72px 0 6px}
+h2+p{color:var(--mu);margin:0 0 22px;max-width:68ch}
+p{margin:0}a{color:inherit}
+.lead{color:var(--mu);font-size:18px;max-width:60ch}
+.row{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+button,.btn,.act a{font:inherit;font-weight:600;font-size:15px;color:var(--tx);background:#232328;border:0;border-radius:999px;padding:11px 18px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center}
+button:hover,.btn:hover,.act a:hover{background:#303036}
+button:focus-visible,a:focus-visible{outline:2px solid var(--tx);outline-offset:3px}
+.btn.main{background:var(--tx);color:#0d0d0f}.btn.main:hover{background:#fff}
+.steps{list-style:none;counter-reset:s;margin:0;padding:0;border-top:1px solid var(--ln)}
+.steps li{counter-increment:s;position:relative;padding:18px 0 18px 56px;border-bottom:1px solid var(--ln)}
+.steps li::before{content:counter(s);position:absolute;left:0;top:15px;font-size:26px;line-height:1.2;font-weight:800;color:var(--rd);font-variant-numeric:tabular-nums}
+.steps p{font-size:18px;font-weight:600;max-width:64ch}small{display:block;color:var(--mu);font-size:15px;max-width:72ch;margin-top:3px}
+.no{margin:26px 0 0;padding:20px 24px;background:var(--pn);border-radius:var(--r)}.no b{display:block;margin-bottom:8px}.no ul{margin:0;padding-left:20px;color:#d6d6da}.no li+li{margin-top:4px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:34px 22px}
+.card{display:flex;flex-direction:column}.tag{color:var(--mu);font-size:15px;margin-bottom:10px}.tag b{color:var(--tx);font-size:20px;margin-right:6px}
+.th{display:block;border-radius:var(--r);overflow:hidden;background:#000}.th img{display:block;width:100%;height:auto}
+.meta{display:flex;gap:12px;margin:13px 0 14px}.meta>img{border-radius:50%;flex:none;width:40px;height:40px}
+h3{font-size:16.5px;line-height:1.35;font-weight:650;margin:0 0 3px}.meta p{color:var(--mu);font-size:14px}
+.act{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto}.act button,.act a{font-size:14px;padding:9px 14px}
+.box{background:var(--pn);border-radius:var(--r);overflow:hidden}
+.bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;padding:14px 18px;border-bottom:1px solid var(--ln);color:var(--mu);font-size:15px}
+pre{margin:0;padding:20px;white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;font-size:15.5px;line-height:1.6}
+table{width:100%;border-collapse:collapse}th,td{text-align:left;vertical-align:top;padding:12px 16px 12px 0;border-bottom:1px solid var(--ln);font-weight:400}
+.set th{color:var(--mu);width:32%}.tm{font-variant-numeric:tabular-nums;white-space:nowrap;width:84px;font-weight:650}.q{color:var(--mu);font-size:15px;width:46%}
+.res{list-style:none;margin:0;padding:0}.res li{padding:11px 0;border-bottom:1px solid var(--ln)}.res span{display:inline-block;color:var(--mu);width:150px}
+@media(max-width:860px){.grid{grid-template-columns:1fr;gap:40px}}
+@media(max-width:600px){main{padding:28px 16px 72px}h2{margin-top:56px}.steps li{padding-left:40px}.q{display:block;width:auto;padding-top:0}.chap tr{display:grid;grid-template-columns:74px 1fr;border-bottom:1px solid var(--ln);padding:12px 0}.chap td{border:0;padding:0}.chap .q{grid-column:2}.res span{display:block}.set th{width:42%}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body><main>
+<header>
+<h1>Загрузить выпуск и запустить A/B-тесты</h1>
+<p class="lead">Выпуск CRYPTUS MEDIA с Николасом, фаундером биржи Bitbase. Здесь шесть превью, названия к ним, описание, настройки и порядок действий для ИИ. Обновлено 22.12.2026.</p>
+<div class="row"><a class="btn main" href="bitbase-youtube-pack.zip" download>Скачать всё одним архивом</a><a class="btn" href="plan.json">plan.json для ИИ</a></div>
+</header>
+
+<section id="steps"><h2>Что сделать</h2><p>Семь шагов по порядку. Названия кнопок — как в русской Студии.</p>
+<ol class="steps"><li><p>Открой Творческую студию YouTube на компьютере, канал CRYPTUS MEDIA.</p><small>С телефона и через API теста нет, он есть только в Студии на компьютере.</small></li><li><p>Нажми «Создать» → «Добавить видео» и загрузи файл выпуска.</p><small>Ссылку на файл даёт Лео, на этой странице его пока нет.</small></li><li><p>Вставь описание целиком, без правок.</p><small>Текст ниже и в файле opisanie.txt. Главы — отдельно, смотри раздел «Главы».</small></li><li><p>Поставь настройки из таблицы «Настройки».</p></li><li><p>В поле «Название» нажми «A/B-тестирование», выбери «Название и значок», добавь варианты A, B, C.</p><small>Именно в таком порядке: при ничьей YouTube оставляет первый. Название и превью каждого варианта — пара, не меняй их местами.</small></li><li><p>Остановись перед публикацией. Напиши: «Готово, жду слова Лео».</p><small>Публикует видео только Лео или тот, кому он прямо сказал.</small></li><li><p>После публикации проверь, что тест идёт: «Аналитика» → «Охват».</p><small>Кнопки теста не было при загрузке — включи его сразу после публикации: «Контент» → видео → «Название».</small></li></ol>
+<div class="no"><b>Чего не делать</b><ul><li>Тексты и картинки не менять, ничего не дописывать.</li><li>Пока идёт тест, название и превью не трогать: YouTube его остановит.</li><li>Не отвечать на комментарии и ничего не писать от имени канала.</li><li>Что-то не сходится со страницей — остановись и спроси, не додумывай.</li></ul></div></section>
+
+<section id="test1"><h2>Тест 1: сразу при загрузке</h2><p>Три пары «превью и название». Вариант A ставь первым.</p>
+<div class="grid"><article class="card" id="A">
+<p class="tag"><b>A</b> Срок</p>
+<a class="th" href="img/a-tebya-zablokiruyut.jpg"><img src="img/a-tebya-zablokiruyut.jpg" width="1920" height="1080" alt="Превью A: надпись «ТЕБЯ ЗАБЛОКИРУЮТ», Лео и Раст крупно, пять бирж под замками" loading="eager"></a>
+<div class="meta"><img src="img/avatar.jpg" width="40" height="40" alt=""><div><h3 id="tA">У НАС ОСТАЛОСЬ ДВА ГОДА. Что будет с криптой в России?</h3><p>CRYPTUS MEDIA · 54 знаков</p></div></div>
+<div class="act"><button data-copy="tA">Скопировать название</button><a download href="img/a-tebya-zablokiruyut.jpg">Скачать превью</a></div>
+</article><article class="card" id="B">
+<p class="tag"><b>B</b> Угроза и решение</p>
+<a class="th" href="img/b-poslednyaya-birzha.jpg"><img src="img/b-poslednyaya-birzha.jpg" width="1920" height="1080" alt="Превью B: надпись «ПОСЛЕДНЯЯ БИРЖА для россиян», Лео и Раст крупно, три биржи зачёркнуты, в центре вопрос" loading="eager"></a>
+<div class="meta"><img src="img/avatar.jpg" width="40" height="40" alt=""><div><h3 id="tB">ТЕБЯ ЗАБЛОКИРУЮТ. Что делать с криптой в России?</h3><p>CRYPTUS MEDIA · 48 знаков</p></div></div>
+<div class="act"><button data-copy="tB">Скопировать название</button><a download href="img/b-poslednyaya-birzha.jpg">Скачать превью</a></div>
+</article><article class="card" id="C">
+<p class="tag"><b>C</b> Срочность</p>
+<a class="th" href="img/c-birzhi-uhodyat-krysha.jpg"><img src="img/c-birzhi-uhodyat-krysha.jpg" width="1920" height="1080" alt="Превью C: надпись «БИРЖИ УХОДЯТ», живой кадр: втроём на крыше в Барселоне" loading="eager"></a>
+<div class="meta"><img src="img/avatar.jpg" width="40" height="40" alt=""><div><h3 id="tC">УСПЕЙ, ПОКА ТЕБЯ НЕ ЗАБЛОКИРОВАЛИ. Где торговать криптой в России?</h3><p>CRYPTUS MEDIA · 66 знаков</p></div></div>
+<div class="act"><button data-copy="tC">Скопировать название</button><a download href="img/c-birzhi-uhodyat-krysha.jpg">Скачать превью</a></div>
+</article></div></section>
+
+<section id="test2"><h2>Тесты 2 и 3: когда закончится первый</h2><p>Тест 2 — победитель первого, D и E. Тест 3 — победитель второго и F. В одном тесте YouTube сравнивает не больше трёх вариантов.</p>
+<div class="grid"><article class="card" id="D">
+<p class="tag"><b>D</b> Новость</p>
+<a class="th" href="img/d-rf-kripta-vse-krysha.jpg"><img src="img/d-rf-kripta-vse-krysha.jpg" width="1920" height="1080" alt="Превью D: надпись «РФ КРИПТА — ВСЁ?», живой кадр: втроём на крыше" loading="lazy"></a>
+<div class="meta"><img src="img/avatar.jpg" width="40" height="40" alt=""><div><h3 id="tD">BITGET УШЁЛ. Где теперь ТОРГОВАТЬ?</h3><p>CRYPTUS MEDIA · 34 знаков</p></div></div>
+<div class="act"><button data-copy="tD">Скопировать название</button><a download href="img/d-rf-kripta-vse-krysha.jpg">Скачать превью</a></div>
+</article><article class="card" id="E">
+<p class="tag"><b>E</b> Вопрос</p>
+<a class="th" href="img/e-birzhi-uhodyat-plyazh.jpg"><img src="img/e-birzhi-uhodyat-plyazh.jpg" width="1920" height="1080" alt="Превью E: надпись «БИРЖИ УХОДЯТ», живой кадр: втроём на пляже" loading="lazy"></a>
+<div class="meta"><img src="img/avatar.jpg" width="40" height="40" alt=""><div><h3 id="tE">РЫНКУ КРИПТЫ КОНЕЦ? Что будет с криптой в России?</h3><p>CRYPTUS MEDIA · 49 знаков</p></div></div>
+<div class="act"><button data-copy="tE">Скопировать название</button><a download href="img/e-birzhi-uhodyat-plyazh.jpg">Скачать превью</a></div>
+</article><article class="card" id="F">
+<p class="tag"><b>F</b> Надежда</p>
+<a class="th" href="img/f-rf-kripta-vse-plyazh.jpg"><img src="img/f-rf-kripta-vse-plyazh.jpg" width="1920" height="1080" alt="Превью F: надпись «РФ КРИПТА — ВСЁ?», живой кадр: втроём на пляже" loading="lazy"></a>
+<div class="meta"><img src="img/avatar.jpg" width="40" height="40" alt=""><div><h3 id="tF">ПОСЛЕДНЯЯ НАДЕЖДА ДЛЯ РОССИЯН. Где ещё торговать криптой в РФ?</h3><p>CRYPTUS MEDIA · 62 знаков</p></div></div>
+<div class="act"><button data-copy="tF">Скопировать название</button><a download href="img/f-rf-kripta-vse-plyazh.jpg">Скачать превью</a></div>
+</article></div></section>
+
+<section id="desc"><h2>Описание</h2><p>Вставить целиком. Внутри ссылка на бота, правила розыгрыша и конкурс комментариев.</p>
+<div class="box"><div class="bar"><span>3438 знаков из 5000, с главами 4813</span><span class="row" style="margin:0"><button data-copy="d">Скопировать описание</button><a class="btn" href="opisanie.txt">opisanie.txt</a></span></div>
+<pre id="d">🎁 Новогодний розыгрыш на $60 000 - 278 призов, депозит не нужен:
+👉 https://t.me/BBGift2027_bot
+
+Биржи уходят из СНГ и замораживают аккаунты, а банки блокируют счета после P2P. Лео и Раст Пентагон встретились в Барселоне с Николасом, фаундером биржи Bitbase, и спросили прямо: где торговать дальше, какая биржа не заблокирует, что делать с «грязными» USDT, кто зарабатывает на ваших ликвидациях и сколько ещё можно торговать без паспорта.
+
+Лео, Раст и Богдан - партнёры Bitbase, вместе выводят биржу на рынок СНГ.
+
+-----------------------------------------
+
+🎁 ПРАВИЛА РОЗЫГРЫША
+
+Призы:
+📱 3 iPhone Duo 2TB
+🎮 10 PlayStation 5 Pro
+🚗 20 боксов GTA VI для PS5
+💵 150 ваучеров Bitbase: 50 по $100 и 100 по $50
+📈 От Раста: 25 доступов в Pentagon Private, 5 мест в DYOR Academy, 30 индикаторов DYOR Mastodon
+🎓 От Лео и CRYPTUS: 5 мест на курсах по ИИ и Meteora
+🔐 От Богдана: 30 доступов в три закрытых сообщества
+
+Как участвовать:
+1. Откройте бота https://t.me/BBGift2027_bot, нажмите /start, зайдите в мини-приложение и примите правила.
+2. Вступите в группу https://t.me/Bitbase_CIS и подпишитесь на каналы https://t.me/CRYPTUS_MEDIA, https://t.me/PentagonChannel и https://t.me/BogdanGdeX. Нажмите «Проверить подписки».
+3. Нажмите «Перейти на Bitbase», зарегистрируйтесь и отправьте в мини-приложении свой UID - номер аккаунта из профиля биржи.
+
+Условия:
+✅ Депозит не нужен
+✅ Заявки - до 31 декабря 2026, 23:59 по Москве
+✅ Итоги - 7 января 2027 в 18:00 по Москве, в прямом эфире
+✅ Победителей выбирают случайно, шансы равные, один приз на человека
+✅ Не отписывайтесь до итогов: подписки проверят ещё раз
+✅ iPhone, PlayStation и GTA можно взять в USDT, остальные призы не меняются
+✅ С 18 лет, из стран, где участие разрешено и приз можно получить
+
+Организатор - Богдан (BGX). Выиграли - напишите ему: https://t.me/BogdanGde_X
+Полные правила и политика данных - в боте. Пароли, коды и ключи от кошелька для участия не нужны.
+
+💬 $1000 ЗА КОММЕНТАРИИ
+Напишите под видео, чего не хватает биржам и какая функция нужна вам, чтобы перейти на Bitbase. Пяти лучшим Раст отправит по $200 - деньгами, не ваучерами.
+
+YouTube не спонсирует эти конкурсы и не отвечает за них. Комментарии должны соответствовать правилам сообщества: https://www.youtube.com/t/community_guidelines
+
+-----------------------------------------
+
+📰 CRYPTUS: https://t.me/CRYPTUS_MEDIA
+🦁 Лео: https://t.me/sirleosir
+📈 Раст: https://t.me/PentagonChannel
+
+🕵️ ИИнспектор Гаджет - подписки на нейросети до 90% дешевле, без передачи аккаунта:
+👉 https://t.me/gadjet_ai_bot?start=c_yt_cryptus
+
+🌍 Плати по пути - виртуальная карта Visa для оплаты за границей прямо из Telegram:
+👉 https://t.me/platipoputi_bot
+
+🔄 Cifra Markets - лицензированный брокер: USDT и биткоин за рубли:
+👉 https://tradernet.by/invite/?utm_campaign=pfu18472933&amp;nn=1&amp;utm_source=partners
+
+-----------------------------------------
+
+📩 Связь и предложения:
+👉 https://t.me/feedback_cryptus_bot
+
+🤝 Партнёрства:
+👉 https://t.me/cryptus_pr
+
+⛔️ Риски криптовалют
+Наше видео не является финансовой рекомендацией. Криптовалюта - высокорискованный актив: 90%+ людей теряют деньги в первый же год, поэтому заходите только суммами, которые не жалко потерять. Я не профессиональный трейдер, часто ошибаюсь и могу продать монету, не сказав об этом сразу, - не копируйте меня вслепую, анализируйте сами и держите риск-менеджмент: решения и их риски - ваши. В России расплачиваться криптой за товары и услуги нельзя. Всем прибыли! Жму руку 💙</pre></div></section>
+
+<section id="settings"><h2>Настройки</h2><p>Раздел «Сведения» при загрузке.</p>
+<table class="set"><tbody><tr><th scope="row">Название по умолчанию</th><td><b>У НАС ОСТАЛОСЬ ДВА ГОДА. Что будет с криптой в России?</b><small>то же, что в варианте A</small></td></tr><tr><th scope="row">Значок по умолчанию</th><td><b>a-tebya-zablokiruyut.jpg</b><small>то же, что в варианте A</small></td></tr><tr><th scope="row">Аудитория</th><td><b>Видео не для детей</b><small>с отметкой «для детей» тест не запустится</small></td></tr><tr><th scope="row">Возрастные ограничения</th><td><b>Нет</b><small>с отметкой 18+ тест не запустится</small></td></tr><tr><th scope="row">Прямая реклама</th><td><b>Да, есть</b><small>Лео и Раст — партнёры биржи Bitbase</small></td></tr><tr><th scope="row">Использование ИИ</th><td><b>Да</b><small>русские голоса в выпуске озвучены ИИ</small></td></tr><tr><th scope="row">Комментарии</th><td><b>Включены</b><small>под видео конкурс на $1000 за комментарии</small></td></tr><tr><th scope="row">Категория</th><td><b>Люди и блоги</b><small>как у прошлых выпусков канала</small></td></tr><tr><th scope="row">Язык видео</th><td><b>Русский</b></td></tr><tr><th scope="row">Формат</th><td><b>Обычное видео, не премьера</b><small>премьеры в A/B-тест не берут</small></td></tr></tbody></table></section>
+
+<section id="chapters"><h2>Главы</h2><p>Время посчитано по исходнику. В финальном видео оно другое: впереди стоит заставка, а часть кусков вырезана. Загрузи видео, открой его расшифровку на YouTube, найди фразу из правого столбца и поставь её время. Первая глава всегда 00:00. Не получается сверить — загружай без глав, добавим позже.</p>
+<div class="row" style="margin:0 0 14px"><button data-copy="c">Скопировать главы</button><a class="btn" href="glavy.txt">glavy.txt</a></div>
+<pre id="c" hidden>Таймкоды:
+00:00 - Где торговать дальше и зачем мы привели Bitbase
+06:23 - Раст: какие биржи ушли и кто следующий
+08:39 - Кто такой Николас: от банков до Bitbase
+11:35 - Зачем Bitbase рынок СНГ, когда другие уходят
+15:35 - Куда ещё идут биржи: Латинская Америка, Казахстан, Грузия
+19:26 - Зачем Лео и Раст стали командой Bitbase
+26:00 - Почему Bitbase не спонсирует Формулу-1 и футбол
+28:34 - Акции, карта и простой интерфейс: планы биржи
+33:14 - Поинты Bitbase: как работают и что дают
+41:24 - Три прогноза: что ждёт биржи в России
+46:43 - Европа: налоги, наличка и биржи без паспорта
+51:50 - Станут ли биржи банками
+54:06 - Обычная биржа или Hyperliquid
+57:15 - «Грязные» USDT, проверки и блокировка аккаунта
+1:01:52 - A-book и B-book: когда биржа играет против вас
+1:07:41 - Как биржи договариваются с властями
+1:14:23 - Нужны ли молодой бирже лицензии
+1:17:20 - Сколько ещё можно торговать без паспорта
+1:19:29 - Почему P2P опасен и чем его заменяют
+1:23:44 - Что дальше: стейблкоины, мемкоины, ИИ-токены
+1:27:02 - Во что вложен сам Николас
+1:29:28 - Какие монеты берёт Bitbase
+1:32:24 - Народная биржа и новые идеи для трейдеров
+1:39:56 - Кормим Николаса русской едой в Барселоне
+1:46:09 - Китайский менталитет: работа по 19 часов
+1:51:15 - Детство Николаса и как подружиться с китайцем
+1:57:54 - NVIDIA, Китай и слухи из твиттера
+2:01:31 - Оценки русской кухне и финал</pre>
+<table class="chap"><tbody><tr><td class="tm">00:00</td><td>Где торговать дальше и зачем мы привели Bitbase</td><td class="q">У нас сегодня необычный выпуск, два ведущих</td></tr><tr><td class="tm">06:23</td><td>Раст: какие биржи ушли и кто следующий</td><td class="q">проблема централизованных бирж, особенно последних нескольких месяцев</td></tr><tr><td class="tm">08:39</td><td>Кто такой Николас: от банков до Bitbase</td><td class="q">Николас, рад знакомству. Ты у нас на канале впервые</td></tr><tr><td class="tm">11:35</td><td>Зачем Bitbase рынок СНГ, когда другие уходят</td><td class="q">Мы все помним, как Binance ушел с российского рынка</td></tr><tr><td class="tm">15:35</td><td>Куда ещё идут биржи: Латинская Америка, Казахстан, Грузия</td><td class="q">А какой рынок сейчас самый перспективный?</td></tr><tr><td class="tm">19:26</td><td>Зачем Лео и Раст стали командой Bitbase</td><td class="q">объяснение вообще, зачем мы привели</td></tr><tr><td class="tm">26:00</td><td>Почему Bitbase не спонсирует Формулу-1 и футбол</td><td class="q">Какой у вас маркетинговый план на следующий год?</td></tr><tr><td class="tm">28:34</td><td>Акции, карта и простой интерфейс: планы биржи</td><td class="q">Мой следующий вопрос — про честную биржу</td></tr><tr><td class="tm">33:14</td><td>Поинты Bitbase: как работают и что дают</td><td class="q">Но поинты BitBase — это как поинты HyperLiquid?</td></tr><tr><td class="tm">41:24</td><td>Три прогноза: что ждёт биржи в России</td><td class="q">Можешь дать три версии своего прогноза по этому</td></tr><tr><td class="tm">46:43</td><td>Европа: налоги, наличка и биржи без паспорта</td><td class="q">Но мы живем в Европе. После запуска правил</td></tr><tr><td class="tm">51:50</td><td>Станут ли биржи банками</td><td class="q">через 5-10 лет биржа будет как необанк, что-то такое?</td></tr><tr><td class="tm">54:06</td><td>Обычная биржа или Hyperliquid</td><td class="q">кто говорит, мне плевать на регулирование централизованных</td></tr><tr><td class="tm">57:15</td><td>«Грязные» USDT, проверки и блокировка аккаунта</td><td class="q">Как работает риск-контроль на бирже?</td></tr><tr><td class="tm">1:01:52</td><td>A-book и B-book: когда биржа играет против вас</td><td class="q">Объясни, пожалуйста, что значит Бибук?</td></tr><tr><td class="tm">1:07:41</td><td>Как биржи договариваются с властями</td><td class="q">Хочу продолжить тему про GR - работу с государством</td></tr><tr><td class="tm">1:14:23</td><td>Нужны ли молодой бирже лицензии</td><td class="q">Любая крупная биржа с именем со временем получает больше лицензий</td></tr><tr><td class="tm">1:17:20</td><td>Сколько ещё можно торговать без паспорта</td><td class="q">Мы из России. И думаю, 75-85% нашего комьюнити</td></tr><tr><td class="tm">1:19:29</td><td>Почему P2P опасен и чем его заменяют</td><td class="q">Биржи заходят на рынок СНГ и открывают P2P площадки</td></tr><tr><td class="tm">1:23:44</td><td>Что дальше: стейблкоины, мемкоины, ИИ-токены</td><td class="q">У меня вопрос про рынок. Мы много говорим про регуляторику</td></tr><tr><td class="tm">1:27:02</td><td>Во что вложен сам Николас</td><td class="q">А во что ты сейчас вложен?</td></tr><tr><td class="tm">1:29:28</td><td>Какие монеты берёт Bitbase</td><td class="q">Ну, я вижу, монет в Битбейсе много, но не слишком</td></tr><tr><td class="tm">1:32:24</td><td>Народная биржа и новые идеи для трейдеров</td><td class="q">Про нашу команду. Открываешь почту, а там опять письмо</td></tr><tr><td class="tm">1:39:56</td><td>Кормим Николаса русской едой в Барселоне</td><td class="q">В общем, мы как обычные стереотипные ребята</td></tr><tr><td class="tm">1:46:09</td><td>Китайский менталитет: работа по 19 часов</td><td class="q">Николас, объясни нашим зрителям китайский менталитет</td></tr><tr><td class="tm">1:51:15</td><td>Детство Николаса и как подружиться с китайцем</td><td class="q">Топ-3 вещи, чтобы стать лучшим другом китайца</td></tr><tr><td class="tm">1:57:54</td><td>NVIDIA, Китай и слухи из твиттера</td><td class="q">У меня один безумный вопрос</td></tr><tr><td class="tm">2:01:31</td><td>Оценки русской кухне и финал</td><td class="q">Без проверки фактов. Без проверки. Так, давай оценим блюдо</td></tr></tbody></table></section>
+
+<section id="reserve"><h2>Запасные названия</h2><p>В тесты не ставить без слова Лео.</p><ul class="res"><li><span>Новость</span>Где ТОРГОВАТЬ после УХОДА BITGET?</li><li><span>Новая биржа</span>ИНФЛЫ запускают БИРЖУ для СНГ</li><li><span>Новая биржа</span>Биржи БЕГУТ из России, а ИНФЛЫ запускают НОВУЮ</li><li><span>Новая биржа</span>Запускаем свой CEX для СНГ</li><li><span>Выгода</span>Биржа, которой НЕ НУЖЕН твой ПАСПОРТ | Bitbase</li><li><span>Выгода</span>Биржа, которой НЕ НУЖЕН твой ПАСПОРТ. Интервью с представителем Bitbase</li></ul></section>
+</main>
+<script type="application/json" id="plan">{"task": "Загрузить выпуск на YouTube-канал CRYPTUS MEDIA и запустить A/B-тесты названий и превью", "updated": "22.12.2026", "video_file": null, "video_file_note": "Файл выпуска даёт Лео, здесь его пока нет", "publish": "Не публиковать без прямого слова Лео", "steps": ["Открой Творческую студию YouTube на компьютере, канал CRYPTUS MEDIA. С телефона и через API теста нет, он есть только в Студии на компьютере.", "Нажми «Создать» → «Добавить видео» и загрузи файл выпуска. Ссылку на файл даёт Лео, на этой странице его пока нет.", "Вставь описание целиком, без правок. Текст ниже и в файле opisanie.txt. Главы — отдельно, смотри раздел «Главы».", "Поставь настройки из таблицы «Настройки».", "В поле «Название» нажми «A/B-тестирование», выбери «Название и значок», добавь варианты A, B, C. Именно в таком порядке: при ничьей YouTube оставляет первый. Название и превью каждого варианта — пара, не меняй их местами.", "Остановись перед публикацией. Напиши: «Готово, жду слова Лео». Публикует видео только Лео или тот, кому он прямо сказал.", "После публикации проверь, что тест идёт: «Аналитика» → «Охват». Кнопки теста не было при загрузке — включи его сразу после публикации: «Контент» → видео → «Название»."], "rules": ["Тексты и картинки не менять, ничего не дописывать.", "Пока идёт тест, название и превью не трогать: YouTube его остановит.", "Не отвечать на комментарии и ничего не писать от имени канала.", "Что-то не сходится со страницей — остановись и спроси, не додумывай."], "description_url": "https://sigmatech0x.github.io/yt-pack-4de186/opisanie.txt", "description": "🎁 Новогодний розыгрыш на $60 000 - 278 призов, депозит не нужен:\n👉 https://t.me/BBGift2027_bot\n\nБиржи уходят из СНГ и замораживают аккаунты, а банки блокируют счета после P2P. Лео и Раст Пентагон встретились в Барселоне с Николасом, фаундером биржи Bitbase, и спросили прямо: где торговать дальше, какая биржа не заблокирует, что делать с «грязными» USDT, кто зарабатывает на ваших ликвидациях и сколько ещё можно торговать без паспорта.\n\nЛео, Раст и Богдан - партнёры Bitbase, вместе выводят биржу на рынок СНГ.\n\n-----------------------------------------\n\n🎁 ПРАВИЛА РОЗЫГРЫША\n\nПризы:\n📱 3 iPhone Duo 2TB\n🎮 10 PlayStation 5 Pro\n🚗 20 боксов GTA VI для PS5\n💵 150 ваучеров Bitbase: 50 по $100 и 100 по $50\n📈 От Раста: 25 доступов в Pentagon Private, 5 мест в DYOR Academy, 30 индикаторов DYOR Mastodon\n🎓 От Лео и CRYPTUS: 5 мест на курсах по ИИ и Meteora\n🔐 От Богдана: 30 доступов в три закрытых сообщества\n\nКак участвовать:\n1. Откройте бота https://t.me/BBGift2027_bot, нажмите /start, зайдите в мини-приложение и примите правила.\n2. Вступите в группу https://t.me/Bitbase_CIS и подпишитесь на каналы https://t.me/CRYPTUS_MEDIA, https://t.me/PentagonChannel и https://t.me/BogdanGdeX. Нажмите «Проверить подписки».\n3. Нажмите «Перейти на Bitbase», зарегистрируйтесь и отправьте в мини-приложении свой UID - номер аккаунта из профиля биржи.\n\nУсловия:\n✅ Депозит не нужен\n✅ Заявки - до 31 декабря 2026, 23:59 по Москве\n✅ Итоги - 7 января 2027 в 18:00 по Москве, в прямом эфире\n✅ Победителей выбирают случайно, шансы равные, один приз на человека\n✅ Не отписывайтесь до итогов: подписки проверят ещё раз\n✅ iPhone, PlayStation и GTA можно взять в USDT, остальные призы не меняются\n✅ С 18 лет, из стран, где участие разрешено и приз можно получить\n\nОрганизатор - Богдан (BGX). Выиграли - напишите ему: https://t.me/BogdanGde_X\nПолные правила и политика данных - в боте. Пароли, коды и ключи от кошелька для участия не нужны.\n\n💬 $1000 ЗА КОММЕНТАРИИ\nНапишите под видео, чего не хватает биржам и какая функция нужна вам, чтобы перейти на Bitbase. Пяти лучшим Раст отправит по $200 - деньгами, не ваучерами.\n\nYouTube не спонсирует эти конкурсы и не отвечает за них. Комментарии должны соответствовать правилам сообщества: https://www.youtube.com/t/community_guidelines\n\n-----------------------------------------\n\n📰 CRYPTUS: https://t.me/CRYPTUS_MEDIA\n🦁 Лео: https://t.me/sirleosir\n📈 Раст: https://t.me/PentagonChannel\n\n🕵️ ИИнспектор Гаджет - подписки на нейросети до 90% дешевле, без передачи аккаунта:\n👉 https://t.me/gadjet_ai_bot?start=c_yt_cryptus\n\n🌍 Плати по пути - виртуальная карта Visa для оплаты за границей прямо из Telegram:\n👉 https://t.me/platipoputi_bot\n\n🔄 Cifra Markets - лицензированный брокер: USDT и биткоин за рубли:\n👉 https://tradernet.by/invite/?utm_campaign=pfu18472933&nn=1&utm_source=partners\n\n-----------------------------------------\n\n📩 Связь и предложения:\n👉 https://t.me/feedback_cryptus_bot\n\n🤝 Партнёрства:\n👉 https://t.me/cryptus_pr\n\n⛔️ Риски криптовалют\nНаше видео не является финансовой рекомендацией. Криптовалюта - высокорискованный актив: 90%+ людей теряют деньги в первый же год, поэтому заходите только суммами, которые не жалко потерять. Я не профессиональный трейдер, часто ошибаюсь и могу продать монету, не сказав об этом сразу, - не копируйте меня вслепую, анализируйте сами и держите риск-менеджмент: решения и их риски - ваши. В России расплачиваться криптой за товары и услуги нельзя. Всем прибыли! Жму руку 💙", "settings": {"Название по умолчанию": {"value": "У НАС ОСТАЛОСЬ ДВА ГОДА. Что будет с криптой в России?", "why": "то же, что в варианте A"}, "Значок по умолчанию": {"value": "a-tebya-zablokiruyut.jpg", "why": "то же, что в варианте A"}, "Аудитория": {"value": "Видео не для детей", "why": "с отметкой «для детей» тест не запустится"}, "Возрастные ограничения": {"value": "Нет", "why": "с отметкой 18+ тест не запустится"}, "Прямая реклама": {"value": "Да, есть", "why": "Лео и Раст — партнёры биржи Bitbase"}, "Использование ИИ": {"value": "Да", "why": "русские голоса в выпуске озвучены ИИ"}, "Комментарии": {"value": "Включены", "why": "под видео конкурс на $1000 за комментарии"}, "Категория": {"value": "Люди и блоги", "why": "как у прошлых выпусков канала"}, "Язык видео": {"value": "Русский", "why": ""}, "Формат": {"value": "Обычное видео, не премьера", "why": "премьеры в A/B-тест не берут"}}, "ab_test_type": "Название и значок (Title and thumbnail)", "ab_tests": [{"test": 1, "when": "сразу при загрузке", "variants": ["A", "B", "C"]}, {"test": 2, "when": "когда YouTube назовёт победителя теста 1, обычно до двух недель", "variants": ["победитель теста 1", "D", "E"]}, {"test": 3, "when": "после теста 2", "variants": ["победитель теста 2", "F"]}], "variants": {"A": {"title": "У НАС ОСТАЛОСЬ ДВА ГОДА. Что будет с криптой в России?", "thumbnail_url": "https://sigmatech0x.github.io/yt-pack-4de186/img/a-tebya-zablokiruyut.jpg", "text_on_thumbnail": "ТЕБЯ ЗАБЛОКИРУЮТ", "angle": "Срок"}, "B": {"title": "ТЕБЯ ЗАБЛОКИРУЮТ. Что делать с криптой в России?", "thumbnail_url": "https://sigmatech0x.github.io/yt-pack-4de186/img/b-poslednyaya-birzha.jpg", "text_on_thumbnail": "ПОСЛЕДНЯЯ БИРЖА для россиян", "angle": "Угроза и решение"}, "C": {"title": "УСПЕЙ, ПОКА ТЕБЯ НЕ ЗАБЛОКИРОВАЛИ. Где торговать криптой в России?", "thumbnail_url": "https://sigmatech0x.github.io/yt-pack-4de186/img/c-birzhi-uhodyat-krysha.jpg", "text_on_thumbnail": "БИРЖИ УХОДЯТ", "angle": "Срочность"}, "D": {"title": "BITGET УШЁЛ. Где теперь ТОРГОВАТЬ?", "thumbnail_url": "https://sigmatech0x.github.io/yt-pack-4de186/img/d-rf-kripta-vse-krysha.jpg", "text_on_thumbnail": "РФ КРИПТА — ВСЁ?", "angle": "Новость"}, "E": {"title": "РЫНКУ КРИПТЫ КОНЕЦ? Что будет с криптой в России?", "thumbnail_url": "https://sigmatech0x.github.io/yt-pack-4de186/img/e-birzhi-uhodyat-plyazh.jpg", "text_on_thumbnail": "БИРЖИ УХОДЯТ", "angle": "Вопрос"}, "F": {"title": "ПОСЛЕДНЯЯ НАДЕЖДА ДЛЯ РОССИЯН. Где ещё торговать криптой в РФ?", "thumbnail_url": "https://sigmatech0x.github.io/yt-pack-4de186/img/f-rf-kripta-vse-plyazh.jpg", "text_on_thumbnail": "РФ КРИПТА — ВСЁ?", "angle": "Надежда"}}, "reserve_titles": ["Где ТОРГОВАТЬ после УХОДА BITGET?", "ИНФЛЫ запускают БИРЖУ для СНГ", "Биржи БЕГУТ из России, а ИНФЛЫ запускают НОВУЮ", "Запускаем свой CEX для СНГ", "Биржа, которой НЕ НУЖЕН твой ПАСПОРТ | Bitbase", "Биржа, которой НЕ НУЖЕН твой ПАСПОРТ. Интервью с представителем Bitbase"], "chapters": {"final": false, "how_to": "Вставлять только со сверенным временем. Найди фразу из phrase в расшифровке видео на YouTube, возьми её время. Не получается — загрузи без глав.", "items": [{"source_time": "00:00", "title": "Где торговать дальше и зачем мы привели Bitbase", "phrase": "У нас сегодня необычный выпуск, два ведущих"}, {"source_time": "06:23", "title": "Раст: какие биржи ушли и кто следующий", "phrase": "проблема централизованных бирж, особенно последних нескольких месяцев"}, {"source_time": "08:39", "title": "Кто такой Николас: от банков до Bitbase", "phrase": "Николас, рад знакомству. Ты у нас на канале впервые"}, {"source_time": "11:35", "title": "Зачем Bitbase рынок СНГ, когда другие уходят", "phrase": "Мы все помним, как Binance ушел с российского рынка"}, {"source_time": "15:35", "title": "Куда ещё идут биржи: Латинская Америка, Казахстан, Грузия", "phrase": "А какой рынок сейчас самый перспективный?"}, {"source_time": "19:26", "title": "Зачем Лео и Раст стали командой Bitbase", "phrase": "объяснение вообще, зачем мы привели"}, {"source_time": "26:00", "title": "Почему Bitbase не спонсирует Формулу-1 и футбол", "phrase": "Какой у вас маркетинговый план на следующий год?"}, {"source_time": "28:34", "title": "Акции, карта и простой интерфейс: планы биржи", "phrase": "Мой следующий вопрос — про честную биржу"}, {"source_time": "33:14", "title": "Поинты Bitbase: как работают и что дают", "phrase": "Но поинты BitBase — это как поинты HyperLiquid?"}, {"source_time": "41:24", "title": "Три прогноза: что ждёт биржи в России", "phrase": "Можешь дать три версии своего прогноза по этому"}, {"source_time": "46:43", "title": "Европа: налоги, наличка и биржи без паспорта", "phrase": "Но мы живем в Европе. После запуска правил"}, {"source_time": "51:50", "title": "Станут ли биржи банками", "phrase": "через 5-10 лет биржа будет как необанк, что-то такое?"}, {"source_time": "54:06", "title": "Обычная биржа или Hyperliquid", "phrase": "кто говорит, мне плевать на регулирование централизованных"}, {"source_time": "57:15", "title": "«Грязные» USDT, проверки и блокировка аккаунта", "phrase": "Как работает риск-контроль на бирже?"}, {"source_time": "1:01:52", "title": "A-book и B-book: когда биржа играет против вас", "phrase": "Объясни, пожалуйста, что значит Бибук?"}, {"source_time": "1:07:41", "title": "Как биржи договариваются с властями", "phrase": "Хочу продолжить тему про GR - работу с государством"}, {"source_time": "1:14:23", "title": "Нужны ли молодой бирже лицензии", "phrase": "Любая крупная биржа с именем со временем получает больше лицензий"}, {"source_time": "1:17:20", "title": "Сколько ещё можно торговать без паспорта", "phrase": "Мы из России. И думаю, 75-85% нашего комьюнити"}, {"source_time": "1:19:29", "title": "Почему P2P опасен и чем его заменяют", "phrase": "Биржи заходят на рынок СНГ и открывают P2P площадки"}, {"source_time": "1:23:44", "title": "Что дальше: стейблкоины, мемкоины, ИИ-токены", "phrase": "У меня вопрос про рынок. Мы много говорим про регуляторику"}, {"source_time": "1:27:02", "title": "Во что вложен сам Николас", "phrase": "А во что ты сейчас вложен?"}, {"source_time": "1:29:28", "title": "Какие монеты берёт Bitbase", "phrase": "Ну, я вижу, монет в Битбейсе много, но не слишком"}, {"source_time": "1:32:24", "title": "Народная биржа и новые идеи для трейдеров", "phrase": "Про нашу команду. Открываешь почту, а там опять письмо"}, {"source_time": "1:39:56", "title": "Кормим Николаса русской едой в Барселоне", "phrase": "В общем, мы как обычные стереотипные ребята"}, {"source_time": "1:46:09", "title": "Китайский менталитет: работа по 19 часов", "phrase": "Николас, объясни нашим зрителям китайский менталитет"}, {"source_time": "1:51:15", "title": "Детство Николаса и как подружиться с китайцем", "phrase": "Топ-3 вещи, чтобы стать лучшим другом китайца"}, {"source_time": "1:57:54", "title": "NVIDIA, Китай и слухи из твиттера", "phrase": "У меня один безумный вопрос"}, {"source_time": "2:01:31", "title": "Оценки русской кухне и финал", "phrase": "Без проверки фактов. Без проверки. Так, давай оценим блюдо"}]}}</script>
+<script>
+document.querySelectorAll('button[data-copy]').forEach(function(b){var w=b.textContent;b.addEventListener('click',function(){
+var t=document.getElementById(b.dataset.copy).textContent;
+function ok(){b.textContent='Скопировано';setTimeout(function(){b.textContent=w},1600)}
+function old(){var a=document.createElement('textarea');a.value=t;a.style.position='fixed';a.style.opacity=0;document.body.appendChild(a);a.select();try{document.execCommand('copy');ok()}catch(x){b.textContent='Выдели текст и скопируй'}a.remove()}
+if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(ok,old)}else{old()}})});
+</script></body></html>
